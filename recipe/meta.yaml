@@ -3,7 +3,7 @@
 
 package:
   name: r-tidygate
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ffed1761003488eca6529a2dabb8b2e4401ae7e57f8db78f68be796c42ec3613
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
